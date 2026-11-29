@@ -7,6 +7,8 @@ Note technique courte sur la transmission d'une consigne à un agent d'IA : ce q
 
 ## Provenance
 
+Publié par Cognéides — Études des intelligences, association en cours de constitution.
+
 Le texte et le code ont été produits avec des modèles d'IA (Gemini, Codex, Claude), puis relus, vérifiés et validés par un humain, qui en assume la publication.
 
 ## Licences
